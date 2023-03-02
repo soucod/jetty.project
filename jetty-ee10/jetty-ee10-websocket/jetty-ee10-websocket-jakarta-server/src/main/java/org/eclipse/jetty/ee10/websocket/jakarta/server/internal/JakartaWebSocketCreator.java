@@ -169,6 +169,7 @@ public class JakartaWebSocketCreator implements WebSocketCreator
         catch (InstantiationException e)
         {
             LOG.warn("Unable to create websocket: {}", config.getEndpointClass().getName(), e);
+            callback.failed(e);
             return null;
         }
     }
